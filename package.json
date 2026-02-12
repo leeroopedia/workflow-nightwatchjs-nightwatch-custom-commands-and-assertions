@@ -1,0 +1,26 @@
+{
+  "name": "workflow-nightwatchjs-nightwatch-custom-commands-and-assertions",
+  "version": "1.0.0",
+  "description": "Extending Nightwatch.js with reusable custom commands and assertions for domain-specific testing patterns",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx nightwatch tests/ --config config/nightwatch.conf.js",
+    "test:headless": "npx nightwatch tests/ --config config/nightwatch.conf.js --headless",
+    "test:chrome": "npx nightwatch tests/ --config config/nightwatch.conf.js --env chrome",
+    "test:firefox": "npx nightwatch tests/ --config config/nightwatch.conf.js --env firefox",
+    "lint": "eslint custom-commands/ custom-assertions/ tests/"
+  },
+  "keywords": [
+    "nightwatch",
+    "custom-commands",
+    "custom-assertions",
+    "e2e-testing",
+    "selenium",
+    "browser-testing"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "nightwatch": "^3.0.0",
+    "chromedriver": "^131.0.0"
+  }
+}
